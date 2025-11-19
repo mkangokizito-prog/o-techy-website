@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>O-Techy — Registration Form</title>
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h1>O-Techy</h1>
+      <div class="sub">where your dreams turn into reality</div>
+    </div>
+
+    <!-- ✅ Formspree endpoint wired in -->
+    <form id="otechyForm" action="https://formspree.io/f/mzzoeqlj" method="POST" novalidate>
+      <div class="grid-2">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="e.g., Elijah" />
+          <div class="hint">At least 4 characters and must include a vowel.</div>
+          <div class="error" id="nameError"></div>
+        </div>
+
+        <div class="field">
+          <label for="surname">Surname</label>
+          <input id="surname" name="surname" type="text" placeholder="e.g., Mkango" />
+          <div class="hint">At least 4 characters and must include a vowel.</div>
+          <div class="error" id="surnameError"></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label for="age">Age</label>
+          <input id="age" name="age" type="number" min="6" max="80" placeholder="e.g., 24" />
+          <div class="hint">Must be between 6 and 80.</div>
+          <div class="error" id="ageError"></div>
+        </div>
+
+        <div class="field">
+          <label for="sex">Sex</label>
+          <select id="sex" name="sex">
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+            <option>Prefer not to say</option>
+          </select>
+          <div class="error" id="sexError"></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label for="marital">Marital status</label>
+          <select id="marital" name="marital">
+            <option value="">Select</option>
+            <option>Single</option>
+            <option>Married</option>
+            <option>Divorced</option>
+            <option>Widowed</option>
+          </select>
+          <div class="error" id="maritalError"></div>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="e.g., 0881234567" />
+          <div class="hint">10 digits. Must start with 08, 088, 09, or 099.</div>
+          <div class="error" id="phoneError"></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="service">How do you want us to help?</label>
+        <select id="service" name="service">
+          <option value="">Select a service</option>
+          <option>Individual Website</option>
+          <option>Church Website</option>
+          <option>School Website</option>
+          <option>Online Forms</option>
+          <option>Any Business Website</option>
+          <option>Farmers Website</option>
+          <option>Online Disease Diagnosis</option>
+          <option>Online Learning Platforms and Tools</option>
+          <option>Mobile Apps</option>
+        </select>
+        <div class="error" id="serviceError"></div>
+      </div>
+
+      <div class="actions">
+        <button type="submit">Submit</button>
+        <span class="success" id="successMsg">Form submitted successfully!</span>
+      </div>
+    </form>
+  </div>
+
+  <!-- Link external JS -->
+  <script src="script.js"></script>
+</body>
+</html>
